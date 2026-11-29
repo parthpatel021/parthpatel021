@@ -1,11 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="422" height="154" viewBox="0 0 422 154">
   <title>E-Cart</title>
   <desc>Browse products and manage a cart in a full-stack shop.</desc>
-  <rect x=".5" y=".5" width="421" height="153" rx="13" fill="#151b23" stroke="#303941"/>
+  <rect x=".5" y=".5" width="421" height="153" rx="13" fill="#171a31" stroke="#3c486b"/>
   <rect x="17" y="26" width="89" height="89" rx="10" fill="#3b301c"/>
   <g transform="translate(34 43) scale(6)" shape-rendering="crispEdges"><path fill="#f7d685" d="M0 1h2v1H0zm2 1h1v1H2zm1 1h6v1H3zm0 1h1v1H3zm5 0h1v1H8zM4 5h4v1H4zm0 2h1v1H4zm3 0h1v1H7z"/></g>
   <text x="123" y="40" fill="#f0f6fc" font-family="ui-monospace, Consolas, monospace" font-size="20" font-weight="bold">E-Cart</text>
   <text x="123" y="69" fill="#c4ced9" font-family="system-ui, sans-serif" font-size="16">Browse products and manage<tspan x="123" dy="22">a cart in a full-stack shop.</tspan></text>
   <circle cx="127" cy="123" r="3" fill="#f7d685"/>
   <text x="138" y="127" fill="#f7d685" font-family="ui-monospace, Consolas, monospace" font-size="11" letter-spacing="1.4">E-COMMERCE APP</text>
+  <path d="M390 22v8m-4-4h8m14 24v5m-2.5-2.5h5M371 17h1m36-2h1" fill="none" stroke="#bdadee" stroke-opacity=".45" stroke-linecap="round"/>
 </svg>

@@ -26,6 +26,7 @@ README = Path(__file__).resolve().parents[2] / "README.md"
 SCENE = README.parent / "assets" / "cosmic-profile.svg"
 AVATAR = SCENE.with_name("avatar.png")
 SCENE_TEMPLATE = Path(__file__).with_name("cosmic-profile.svg")
+TRAIL_TEMPLATE = SCENE_TEMPLATE.with_name("cosmic-trail.svg")
 START = "<!-- profile-stats:start -->"
 END = "<!-- profile-stats:end -->"
 
@@ -122,16 +123,15 @@ def render_stats(stats):
     )
 
 
-def render_scene(stats):
-    return Template(SCENE_TEMPLATE.read_text(encoding="utf-8")).substitute(
-        avatar=b64encode(AVATAR.read_bytes()).decode("ascii"),
-        commits=f"{stats.commits:,}",
-        contributions=f"{stats.contributions:,}",
-        repos=f"{stats.repos:,}",
-        pull_requests=f"{stats.pull_requests:,}",
-        total_installs=f"{stats.total_installs:,}",
-        **{key.replace("-", "_"): f"{value:,}" for key, value in stats.installs.items()},
-    )
+def render_artwork():
+    portrait = b64encode(AVATAR.read_bytes()).decode("ascii")
+    hero = Template(SCENE_TEMPLATE.read_text(encoding="utf-8"))
+    trail = Template(TRAIL_TEMPLATE.read_text(encoding="utf-8"))
+    artwork = {SCENE: hero.substitute(avatar=portrait)}
+    # Each strip starts its eight-second leg after the preceding strip.
+    for section, phase in (("work", 24), ("stats", 16), ("footer", 8)):
+        artwork[SCENE.with_name(f"cosmic-trail-{section}.svg")] = trail.substitute(phase=phase)
+    return artwork
 
 
 def main():
@@ -142,11 +142,12 @@ def main():
     _, after = stats_block.split(END, 1)
     stats = fetch_stats()
     updated = f"{before}{START}\n{render_stats(stats)}\n{END}{after}"
-    scene = render_scene(stats)
+    artwork = render_artwork()
     if updated != readme:
         README.write_text(updated, encoding="utf-8", newline="\n")
-    if not SCENE.is_file() or SCENE.read_text(encoding="utf-8") != scene:
-        SCENE.write_text(scene, encoding="utf-8", newline="\n")
+    for path, svg in artwork.items():
+        if not path.is_file() or path.read_text(encoding="utf-8") != svg:
+            path.write_text(svg, encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":

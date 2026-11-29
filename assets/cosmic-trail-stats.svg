@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="38" viewBox="0 0 860 38">
+  <defs>
+    <linearGradient id="sky">
+      <stop stop-color="#101c31"/>
+      <stop offset=".55" stop-color="#2b2048"/>
+      <stop offset="1" stop-color="#132b42"/>
+    </linearGradient>
+    <pattern id="stars" width="112" height="38" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="9" r="1" fill="#c9d6ff" opacity=".62"/>
+      <circle cx="46" cy="29" r=".85" fill="#e9caff" opacity=".65"/>
+      <path d="M91 8v6m-3-3h6" stroke="#e2c6ff" opacity=".5"/>
+    </pattern>
+  </defs>
+  <style>
+    .bot { animation: travel 32s linear -16s infinite; }
+    @keyframes travel {
+      0% { transform: translate(32px, 19px); opacity: 1; }
+      24.9% { transform: translate(828px, 19px); opacity: 1; }
+      25%, 100% { transform: translate(828px, 19px); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) { .bot { display: none; } }
+  </style>
+  <rect x=".5" y=".5" width="859" height="37" rx="10" fill="url(#sky)" stroke="#3a4267"/>
+  <rect x="12" y="3" width="836" height="32" fill="url(#stars)"/>
+  <path d="M32 19h796" stroke="#7899cb" stroke-opacity=".55" stroke-dasharray="2 8"/>
+  <g class="bot" shape-rendering="crispEdges">
+    <path fill="#8cf2d5" d="M-2-15h4v5h-4zM-12-10h24v3h3V8h-3v4h-6V9H-6v3h-6V8h-3V-7h3z"/>
+    <path fill="#153548" d="M-10-5h20v11h-20z"/>
+    <path fill="#f4fffc" d="M-7-3h4v5h-4zm10 0h4v5H3z"/>
+    <path fill="#f9db9e" d="M-3-16h6v3h-6z"/>
+  </g>
+</svg>

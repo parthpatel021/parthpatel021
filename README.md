@@ -1,9 +1,6 @@
-![Parth Patel’s cosmic profile with a floating avatar and a roaming pixel robot. Expand the text version for project links, stats and profiles.](assets/cosmic-profile.svg)
-
-<details>
-<summary>Read the profile as text · Project links, stats &amp; socials</summary>
-
 # Parth Patel
+
+<img src="assets/cosmic-profile.svg" alt="Parth Patel’s floating avatar and pixel robot against a starfield" width="860">
 
 I migrate ideas from my brain to the machine and use modern tools to build the digital world I imagine.
 
@@ -19,7 +16,9 @@ I gave spreadsheets a home inside VS Code. Now even my CSVs have too many tabs o
   <a href="https://github.com/parthpatel021/E-Cart"><img src="assets/e-cart.svg" width="48%" alt="E-Cart — Browse products and manage a cart in a full-stack shop."></a>
 </p>
 
-[Sheet Viewer demo](https://github.com/parthpatel021/sheet-viewer/blob/main/assets/demo.gif) · [Odoo Dev Kit on Marketplace](https://marketplace.visualstudio.com/items?itemName=ParthPatel.odoo-dev-kit) · [CanvasCraft demo](https://canvas-craft-psi.vercel.app/) · [E-Cart controllers](https://github.com/parthpatel021/E-Cart/tree/main/controllers)
+[Sheet Viewer demo and setup](https://github.com/parthpatel021/sheet-viewer#readme) · [Odoo Dev Kit on Marketplace](https://marketplace.visualstudio.com/items?itemName=ParthPatel.odoo-dev-kit) · [CanvasCraft demo](https://canvas-craft-psi.vercel.app/) · [E-Cart controllers](https://github.com/parthpatel021/E-Cart/tree/main/controllers)
+
+<img src="assets/cosmic-trail-work.svg" alt="" width="860">
 
 ## Behind the builds
 
@@ -48,8 +47,10 @@ I gave spreadsheets a home inside VS Code. Now even my CSVs have too many tabs o
 <sub>Refreshed daily by GitHub Actions. Marketplace counts unique installations per extension and excludes updates.</sub>
 <!-- profile-stats:end -->
 
+<img src="assets/cosmic-trail-stats.svg" alt="" width="860">
+
 ## Elsewhere
 
 [Personal website](https://parth-patel.in/) · [Portfolio](https://parth-o21.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/parthpatel021/) · [LeetCode](https://leetcode.com/u/parth_o21/)
 
-</details>
+<img src="assets/cosmic-trail-footer.svg" alt="" width="860">
