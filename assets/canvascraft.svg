@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="422" height="154" viewBox="0 0 422 154">
+  <title>CanvasCraft</title>
+  <desc>Sketch and share a live whiteboard with a hand-drawn style.</desc>
+  <rect x=".5" y=".5" width="421" height="153" rx="13" fill="#151b23" stroke="#303941"/>
+  <rect x="17" y="26" width="89" height="89" rx="10" fill="#182f49"/>
+  <g transform="translate(34 43) scale(6)" shape-rendering="crispEdges"><path fill="#9ed2ff" d="M0 1h9v7H0z"/><path fill="#132e48" d="M1 2h7v5H1z"/><path fill="#9ed2ff" d="M2 5h1v1H2zm1-1h1v1H3zm1 1h1v1H4zm1-1h1v1H5zm1-1h1v1H6z"/></g>
+  <text x="123" y="40" fill="#f0f6fc" font-family="ui-monospace, Consolas, monospace" font-size="20" font-weight="bold">CanvasCraft</text>
+  <text x="123" y="69" fill="#c4ced9" font-family="system-ui, sans-serif" font-size="16">Sketch and share a live whiteboard<tspan x="123" dy="22">with a hand-drawn style.</tspan></text>
+  <circle cx="127" cy="123" r="3" fill="#9ed2ff"/>
+  <text x="138" y="127" fill="#9ed2ff" font-family="ui-monospace, Consolas, monospace" font-size="11" letter-spacing="1.4">WHITEBOARD</text>
+</svg>

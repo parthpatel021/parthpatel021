@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="860" height="218" viewBox="0 0 860 218">
+  <title>Parth Patel’s bio</title>
+  <desc>I build VS Code extensions and web apps. I gave spreadsheets a home inside VS Code. Now even my CSVs have too many tabs open.</desc>
+  <style>
+    .still { display: none; }
+    @media (prefers-reduced-motion: reduce) {
+      .roamer { display: none; }
+      .still { display: inline; }
+    }
+  </style>
+  <defs>
+    <g id="robot" shape-rendering="crispEdges">
+      <path fill="#0d1519" d="M-15-10h30v22h-30z"/>
+      <path fill="#7ee7ad" d="M-2-16h4v6h-4zM-12-10h24v3h3V8h-3v3h-24V8h-3V-7h3z"/>
+      <path fill="#12362d" d="M-10-5h20v11h-20z"/>
+      <path fill="#effff5" d="M-7-3h4v5h-4zm10 0h4v5H3z"/>
+      <path fill="#51a878" d="M-11 11h7v5h-7zm15 0h7v5H4z"/>
+      <path fill="#f7d685" d="M-3-17h6v4h-6z"/>
+    </g>
+  </defs>
+  <rect x=".5" y=".5" width="859" height="217" rx="16" fill="#111820" stroke="#303941"/>
+  <rect x="31" y="27" width="798" height="164" rx="16" fill="none" stroke="#354451" stroke-dasharray="2 7" stroke-linecap="round"/>
+  <text x="74" y="83" fill="#f0f6fc" font-family="system-ui, sans-serif" font-size="28" font-weight="bold">I build VS Code extensions and web apps.</text>
+  <text x="74" y="122" fill="#c4ced9" font-family="system-ui, sans-serif" font-size="24">I gave spreadsheets a home inside VS Code.</text>
+  <text x="74" y="152" fill="#7ee7ad" font-family="system-ui, sans-serif" font-size="24">Now even my CSVs have too many tabs open.</text>
+  <g class="roamer">
+    <animateMotion path="M 93 27 H 813 Q 829 27 829 43 V 175 Q 829 191 813 191 H 47 Q 31 191 31 175 V 43 Q 31 27 47 27 Z" dur="15s" repeatCount="indefinite"/>
+    <use xlink:href="#robot"/>
+  </g>
+  <use class="still" xlink:href="#robot" x="93" y="27"/>
+</svg>
