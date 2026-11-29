@@ -30,9 +30,9 @@ I gave spreadsheets a home inside VS Code. Now even my CSVs have too many tabs o
 <!-- profile-stats:start -->
 | Metric | Count |
 | :--- | ---: |
-| [Total public commits indexed by GitHub](https://github.com/search?q=author%3Aparthpatel021&type=commits) | **140** |
-| [GitHub contributions in the last 12 months](https://github.com/parthpatel021#contribution-activity) | **114** |
-| [Public repositories](https://github.com/parthpatel021?tab=repositories) | **13** |
+| [Total public commits indexed by GitHub](https://github.com/search?q=author%3Aparthpatel021&type=commits) | **141** |
+| [GitHub contributions in the last 12 months](https://github.com/parthpatel021#contribution-activity) | **117** |
+| [Public repositories](https://github.com/parthpatel021?tab=repositories) | **14** |
 | [Public pull requests opened](https://github.com/search?q=author%3Aparthpatel021+is%3Apr+is%3Apublic&type=pullrequests) | **5** |
 | VS Code Marketplace installs across three extensions | **56** |
 
