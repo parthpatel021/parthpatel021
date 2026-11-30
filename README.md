@@ -20,7 +20,7 @@
 <!-- profile-stats:start -->
 <p>
   <a href="https://github.com/search?q=author%3Aparthpatel021&amp;type=commits"><img src="assets/stats/commits.svg" alt="Commits: 142" width="24%"></a>
-  <a href="https://github.com/parthpatel021?tab=overview"><img src="assets/stats/contributions.svg" alt="Contributions (12 months): 117" width="24%"></a>
+  <a href="https://github.com/parthpatel021?tab=overview"><img src="assets/stats/contributions.svg" alt="Contributions (12 months): 118" width="24%"></a>
   <a href="https://github.com/parthpatel021?tab=repositories"><img src="assets/stats/repos.svg" alt="Repos: 14" width="24%"></a>
   <a href="https://github.com/search?q=author%3Aparthpatel021+is%3Apr+is%3Apublic&amp;type=pullrequests"><img src="assets/stats/pull-requests.svg" alt="Pull requests: 5" width="24%"></a>
 </p>
