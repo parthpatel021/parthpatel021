@@ -1,24 +1,14 @@
-# Parth Patel
-
-<img src="assets/cosmic-profile.svg" alt="Parth Patel’s floating avatar and pixel robot against a starfield" width="860">
-
-I migrate ideas from my brain to the machine and use modern tools to build the digital world I imagine.
-
-I gave spreadsheets a home inside VS Code. Now even my CSVs have too many tabs open.
+<img src="assets/profile/cosmic-profile.svg" alt="Parth Patel. I migrate ideas from my brain to the machine and use modern tools to build the digital world I imagine." width="860">
 
 ## Featured work
 
 <p>
-  <a href="https://github.com/parthpatel021/sheet-viewer"><img src="assets/sheet-viewer.svg" width="48%" alt="sheet-viewer — Edit Excel and CSV files in a grid inside VS Code."></a>
-  <a href="https://github.com/parthpatel021/odoo-dev-kit"><img src="assets/odoo-dev-kit.svg" width="48%" alt="odoo-dev-kit — Run Odoo and manage addon branches from the VS Code sidebar."></a>
+  <a href="https://github.com/parthpatel021/sheet-viewer"><img src="assets/projects/sheet-viewer.svg" width="48%" alt="sheet-viewer — Edit Excel and CSV files in a grid inside VS Code."></a>
+  <a href="https://github.com/parthpatel021/odoo-dev-kit"><img src="assets/projects/odoo-dev-kit.svg" width="48%" alt="odoo-dev-kit — Run Odoo and manage addon branches from the VS Code sidebar."></a>
   <br>
-  <a href="https://github.com/parthpatel021/CanvasCraft"><img src="assets/canvascraft.svg" width="48%" alt="CanvasCraft — Sketch and share a live whiteboard with a hand-drawn style."></a>
-  <a href="https://github.com/parthpatel021/E-Cart"><img src="assets/e-cart.svg" width="48%" alt="E-Cart — Browse products and manage a cart in a full-stack shop."></a>
+  <a href="https://github.com/parthpatel021/CanvasCraft"><img src="assets/projects/canvascraft.svg" width="48%" alt="CanvasCraft — Sketch and share a live whiteboard with a hand-drawn style."></a>
+  <a href="https://github.com/parthpatel021/E-Cart"><img src="assets/projects/e-cart.svg" width="48%" alt="E-Cart — Browse products and manage a cart in a full-stack shop."></a>
 </p>
-
-[Sheet Viewer demo and setup](https://github.com/parthpatel021/sheet-viewer#readme) · [Odoo Dev Kit on Marketplace](https://marketplace.visualstudio.com/items?itemName=ParthPatel.odoo-dev-kit) · [CanvasCraft demo](https://canvas-craft-psi.vercel.app/) · [E-Cart controllers](https://github.com/parthpatel021/E-Cart/tree/main/controllers)
-
-<img src="assets/cosmic-trail-work.svg" alt="" width="860">
 
 ## Behind the builds
 
@@ -28,29 +18,27 @@ I gave spreadsheets a home inside VS Code. Now even my CSVs have too many tabs o
 ## Stats
 
 <!-- profile-stats:start -->
-| Metric | Count |
-| :--- | ---: |
-| [Total public commits indexed by GitHub](https://github.com/search?q=author%3Aparthpatel021&type=commits) | **141** |
-| [GitHub contributions in the last 12 months](https://github.com/parthpatel021#contribution-activity) | **117** |
-| [Public repositories](https://github.com/parthpatel021?tab=repositories) | **14** |
-| [Public pull requests opened](https://github.com/search?q=author%3Aparthpatel021+is%3Apr+is%3Apublic&type=pullrequests) | **5** |
-| VS Code Marketplace installs across three extensions | **56** |
+<p>
+  <a href="https://github.com/search?q=author%3Aparthpatel021&amp;type=commits"><img src="assets/stats/commits.svg" alt="Commits: 142" width="24%"></a>
+  <a href="https://github.com/parthpatel021?tab=overview"><img src="assets/stats/contributions.svg" alt="Contributions (12 months): 117" width="24%"></a>
+  <a href="https://github.com/parthpatel021?tab=repositories"><img src="assets/stats/repos.svg" alt="Repos: 14" width="24%"></a>
+  <a href="https://github.com/search?q=author%3Aparthpatel021+is%3Apr+is%3Apublic&amp;type=pullrequests"><img src="assets/stats/pull-requests.svg" alt="Pull requests: 5" width="24%"></a>
+</p>
 
 ### Downloads & installs
 
-| VS Code extension | Installs |
-| :--- | ---: |
-| [Sheet Viewer](https://marketplace.visualstudio.com/items?itemName=ParthPatel.sheet-viewer) | **4** |
-| [Odoo Dev Kit](https://marketplace.visualstudio.com/items?itemName=ParthPatel.odoo-dev-kit) | **28** |
-| [Markdown Preview](https://marketplace.visualstudio.com/items?itemName=ParthPatel.md-preview) | **24** |
-
-<sub>Refreshed daily by GitHub Actions. Marketplace counts unique installations per extension and excludes updates.</sub>
+<p>
+  <a href="https://marketplace.visualstudio.com/publishers/ParthPatel"><img src="assets/stats/total-installs.svg" alt="Total installs: 56" width="24%"></a>
+  <a href="https://marketplace.visualstudio.com/items?itemName=ParthPatel.sheet-viewer"><img src="assets/stats/sheet-viewer.svg" alt="Sheet Viewer: 4" width="24%"></a>
+  <a href="https://marketplace.visualstudio.com/items?itemName=ParthPatel.odoo-dev-kit"><img src="assets/stats/odoo-dev-kit.svg" alt="Odoo Dev Kit: 28" width="24%"></a>
+  <a href="https://marketplace.visualstudio.com/items?itemName=ParthPatel.md-preview"><img src="assets/stats/md-preview.svg" alt="Markdown Preview: 24" width="24%"></a>
+</p>
 <!-- profile-stats:end -->
-
-<img src="assets/cosmic-trail-stats.svg" alt="" width="860">
 
 ## Elsewhere
 
-[Personal website](https://parth-patel.in/) · [Portfolio](https://parth-o21.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/parthpatel021/) · [LeetCode](https://leetcode.com/u/parth_o21/)
-
-<img src="assets/cosmic-trail-footer.svg" alt="" width="860">
+<p>
+  <a href="https://parth-patel.in/"><img src="assets/links/website.svg" alt="Personal website" width="24%"></a>
+  <a href="https://www.linkedin.com/in/parthpatel021/"><img src="assets/links/linkedin.svg" alt="LinkedIn" width="24%"></a>
+  <a href="https://leetcode.com/u/parth_o21/"><img src="assets/links/leetcode.svg" alt="LeetCode" width="24%"></a>
+</p>

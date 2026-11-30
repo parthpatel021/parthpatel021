@@ -9,8 +9,8 @@ on:
       - '.github/workflows/profile-stats.yml'
       - '.github/scripts/update_profile_stats.py'
       - '.github/scripts/cosmic-profile.svg'
-      - '.github/scripts/cosmic-trail.svg'
-      - 'assets/avatar.png'
+      - '.github/scripts/stats-card.svg'
+      - 'assets/profile/avatar.png'
 
 concurrency:
   group: profile-stats
@@ -30,7 +30,7 @@ jobs:
         run: python3 .github/scripts/update_profile_stats.py
       - name: Commit updated profile
         run: |
-          git add -- README.md assets/cosmic-profile.svg assets/cosmic-trail-{work,stats,footer}.svg
+          git add -- README.md assets/profile/cosmic-profile.svg assets/stats
           if git diff --cached --quiet; then
             exit 0
           fi
