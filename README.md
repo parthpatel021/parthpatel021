@@ -28,10 +28,10 @@
 ### Downloads & installs
 
 <p>
-  <a href="https://marketplace.visualstudio.com/publishers/ParthPatel"><img src="assets/stats/total-installs.svg" alt="Total installs: 109" width="24%"></a>
-  <a href="https://marketplace.visualstudio.com/items?itemName=ParthPatel.sheet-viewer"><img src="assets/stats/sheet-viewer.svg" alt="Sheet Viewer: 56" width="24%"></a>
+  <a href="https://marketplace.visualstudio.com/publishers/ParthPatel"><img src="assets/stats/total-installs.svg" alt="Total installs: 118" width="24%"></a>
+  <a href="https://marketplace.visualstudio.com/items?itemName=ParthPatel.sheet-viewer"><img src="assets/stats/sheet-viewer.svg" alt="Sheet Viewer: 64" width="24%"></a>
   <a href="https://marketplace.visualstudio.com/items?itemName=ParthPatel.odoo-dev-kit"><img src="assets/stats/odoo-dev-kit.svg" alt="Odoo Dev Kit: 29" width="24%"></a>
-  <a href="https://marketplace.visualstudio.com/items?itemName=ParthPatel.md-preview"><img src="assets/stats/md-preview.svg" alt="Markdown Preview: 24" width="24%"></a>
+  <a href="https://marketplace.visualstudio.com/items?itemName=ParthPatel.md-preview"><img src="assets/stats/md-preview.svg" alt="Markdown Preview: 25" width="24%"></a>
 </p>
 <!-- profile-stats:end -->
 
