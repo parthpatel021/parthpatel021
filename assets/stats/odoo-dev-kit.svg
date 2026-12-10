@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="209" height="99" viewBox="0 0 209 99">
-  <desc>Odoo Dev Kit: 29</desc>
+  <desc>Odoo Dev Kit: 30</desc>
   <defs>
     <linearGradient id="sky" x2="1" y2="1">
       <stop stop-color="#151f36"/>
@@ -18,6 +18,6 @@
   </style>
   <rect x=".5" y=".5" width="208" height="98" rx="12" fill="url(#sky)" stroke="#445478"/>
   <path d="M18 22v6m-3-3h6M186 73h2" stroke="#cbbbff" opacity=".5"/>
-  <text class="value" x="104.5" y="51">29</text>
+  <text class="value" x="104.5" y="51">30</text>
   <text class="label" x="104.5" y="77">Odoo Dev Kit</text>
 </svg>
