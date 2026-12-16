@@ -19,17 +19,17 @@
 
 <!-- profile-stats:start -->
 <p>
-  <a href="https://github.com/search?q=author%3Aparthpatel021&amp;type=commits"><img src="assets/stats/commits.svg" alt="Commits: 159" width="24%"></a>
-  <a href="https://github.com/parthpatel021?tab=overview"><img src="assets/stats/contributions.svg" alt="Contributions (12 months): 148" width="24%"></a>
-  <a href="https://github.com/parthpatel021?tab=repositories"><img src="assets/stats/repos.svg" alt="Repos: 14" width="24%"></a>
+  <a href="https://github.com/search?q=author%3Aparthpatel021&amp;type=commits"><img src="assets/stats/commits.svg" alt="Commits: 164" width="24%"></a>
+  <a href="https://github.com/parthpatel021?tab=overview"><img src="assets/stats/contributions.svg" alt="Contributions (12 months): 178" width="24%"></a>
+  <a href="https://github.com/parthpatel021?tab=repositories"><img src="assets/stats/repos.svg" alt="Repos: 15" width="24%"></a>
   <a href="https://github.com/search?q=author%3Aparthpatel021+is%3Apr+is%3Apublic&amp;type=pullrequests"><img src="assets/stats/pull-requests.svg" alt="Pull requests: 9" width="24%"></a>
 </p>
 
 ### Downloads & installs
 
 <p>
-  <a href="https://marketplace.visualstudio.com/publishers/ParthPatel"><img src="assets/stats/total-installs.svg" alt="Total installs: 153" width="24%"></a>
-  <a href="https://marketplace.visualstudio.com/items?itemName=ParthPatel.sheet-viewer"><img src="assets/stats/sheet-viewer.svg" alt="Sheet Viewer: 97" width="24%"></a>
+  <a href="https://marketplace.visualstudio.com/publishers/ParthPatel"><img src="assets/stats/total-installs.svg" alt="Total installs: 158" width="24%"></a>
+  <a href="https://marketplace.visualstudio.com/items?itemName=ParthPatel.sheet-viewer"><img src="assets/stats/sheet-viewer.svg" alt="Sheet Viewer: 102" width="24%"></a>
   <a href="https://marketplace.visualstudio.com/items?itemName=ParthPatel.odoo-dev-kit"><img src="assets/stats/odoo-dev-kit.svg" alt="Odoo Dev Kit: 30" width="24%"></a>
   <a href="https://marketplace.visualstudio.com/items?itemName=ParthPatel.md-preview"><img src="assets/stats/md-preview.svg" alt="Markdown Preview: 26" width="24%"></a>
 </p>
